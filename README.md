@@ -15,4 +15,5 @@ Studied at the Lviv Physics and Mathematics Lyceum, a boarding school at Ivan Fr
 ## Get in touch
 - Website: [evidencegrid.space](https://evidencegrid.space)
 - LinkedIn: [linkedin.com/in/ihor-maniuh](https://www.linkedin.com/in/ihor-maniuh)
+- Evidencegrid on X: [@evidence_grid](https://x.com/evidence_grid)
 - Email: maniuh.ihor@evidencegrid.space
